@@ -1,0 +1,7 @@
+
+Resumen del análisis
+
+Archivo: texto.txt
+Líneas: 5
+Palabras: 14
+Caracteres: 89

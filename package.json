@@ -1,0 +1,19 @@
+{
+  "name": "lab13-multimedios",
+  "version": "1.0.0",
+  "description": "Laboratorio 13 - Analizador de archivos con Node.js",
+  "type": "module",
+  "main": "analizar.js",
+  "scripts": {
+    "start": "node analizar.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "parseargs",
+    "styletext",
+    "fs"
+  ],
+  "author": "Bryan Calderón",
+  "license": "ISC"
+}
